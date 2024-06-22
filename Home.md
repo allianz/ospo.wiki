@@ -7,7 +7,7 @@
 ### 1. Contributing Guidelines
 
 * [Code of Conduct](https://github.com/allianz/.github/blob/main/CODE_OF_CONDUCT.md)
-* [Cloning a Repository](guides/cloning_a_repository.md)
+* [Cloning a Repository](Cloning Repositories from the Allianz GitHub Organization)
 * [Code Review Process](guides/code_review_process.md)
 <!--* [DCO](guides/dco.md)-->
 <!--
