@@ -18,7 +18,7 @@
 ### 2. Repository Lifecycle
 
 <!--* [Creating a Repository](guides/release.md)-->
-* [Standards and Compliance](guides/standards_and_compliance.md)
+* [Standards and Compliance](Standards-and-Compliance)
 * [Archiving a Repository](guides/archiving_a_repository.md)
 
 ### 3. Team Management
