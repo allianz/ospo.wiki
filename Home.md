@@ -19,7 +19,7 @@
 
 <!--* [Creating a Repository](guides/release.md)-->
 * [Standards and Compliance](Standards-and-Compliance)
-* [Archiving a Repository](guides/archiving_a_repository.md)
+* [Archiving a Repository](Archiving-a-Repository)
 
 ### 3. Team Management
 
