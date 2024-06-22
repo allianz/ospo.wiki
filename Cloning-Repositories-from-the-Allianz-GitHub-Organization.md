@@ -1,4 +1,4 @@
-# Cloning Repositories from the Allianz GitHub Organization
+
 
 This guide provides two methods: using a fine-grained token manually or using the GitHub CLI.
  Github [recommends](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens#keeping-your-personal-access-tokens-secure) using the CLI, 
