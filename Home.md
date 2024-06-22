@@ -31,4 +31,4 @@
 * [Vulnerability Reporting](https://github.com/allianz/.github/blob/main/SECURITY.md)
 * [Dependabot](Dependabot)
 * [Code Scanning](Code-Scanning)
-* [Secret Scanning](guides/secret_scanning.md)
+* [Secret Scanning](Secret-Scanning)
