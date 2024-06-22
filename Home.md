@@ -24,7 +24,7 @@
 ### 3. Team Management
 
 * [Joining a Team](Joining-a-Team)
-* [Creating a Team](guides/creating_a_team.md)
+* [Creating a Team](Creating-a-Team)
 
 ### 4. Security
 
