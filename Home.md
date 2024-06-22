@@ -8,7 +8,7 @@
 
 * [Code of Conduct](https://github.com/allianz/.github/blob/main/CODE_OF_CONDUCT.md)
 * [Cloning a Repository](Cloning-Repositories-from-the-Allianz-GitHub-Organization)
-* [Code Review Process](guides/code_review_process.md)
+* [Code Review Process](Code-Review-Process)
 <!--* [DCO](guides/dco.md)-->
 <!--
 #### 3. Licensing
