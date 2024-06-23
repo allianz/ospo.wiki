@@ -1,4 +1,3 @@
-## Guides
 <!--
 #### 1. Introduction
 * Overview of Open Source
