@@ -42,7 +42,7 @@ The following steps outline the process for creating and releasing an open-sourc
      ```
      
 6. **Final review:**
-   - Once all activities have been completed and your assigned task is closed, a final review will be conducted. If no issues are found, you can proceed with creating the repository.
+   - Once all activities have been completed, a final review will be conducted. If no issues are found, you can proceed with creating the repository.
 
 7. **Create GitHub repository**
    - Create a GIAM group to manage access to the repository. Details can be found [here](creating_a_team.md).
