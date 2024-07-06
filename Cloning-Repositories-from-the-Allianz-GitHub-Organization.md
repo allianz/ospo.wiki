@@ -50,7 +50,7 @@ This guide provides two methods: using the GitHub CLI or using a fine-grained to
     - Provide a name and set an expiration date for the token.
     - Under *Resource owner*, select Allianz.
     - Select `Only select repositories` and choose the repositories you want to access.
-    - Grant the following repository permissions:
+    - Grant only the following repository permissions:
         - Contents: `Read and write`
         - Metadata: `Read`
     - Click `Generate token`.
