@@ -1,6 +1,6 @@
 
 
-This guide provides two methods: using a fine-grained token manually or using the GitHub CLI.
+This guide provides two methods: using the GitHub CLI or using a fine-grained token.
  Github [recommends](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens#keeping-your-personal-access-tokens-secure) using the CLI, 
  as it is more secure and convenient.
 
