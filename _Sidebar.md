@@ -6,7 +6,7 @@
 ### 1. Contributing Guidelines
 
 * [Code of Conduct](https://github.com/allianz/.github/blob/main/CODE_OF_CONDUCT.md)
-* [Accessing Github](Accessing-Github)
+* [Accessing Github with CLI](Accessing-Github)
 * [Code Review Process](Code-Review-Process)
 <!--* [DCO](guides/dco.md)-->
 <!--
