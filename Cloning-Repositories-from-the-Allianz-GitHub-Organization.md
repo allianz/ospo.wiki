@@ -32,15 +32,6 @@ This guide provides two methods: using the GitHub CLI or using a fine-grained to
         gh repo clone allianz/<repository>
         ```
 
-3. **Additional `gh` Commands:**
-    - View details of a repository:
-        ```sh
-        gh repo view allianz/<repository>
-        ```
-    - Create an issue in a repository:
-        ```sh
-        gh issue create --title "Issue title" --body "Issue description" --repo allianz/<repository>
-        ```
 
 ---
 
