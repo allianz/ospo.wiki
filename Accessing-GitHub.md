@@ -2,7 +2,9 @@
 
 This guide provides two methods: using the GitHub CLI or using a fine-grained token.
  Github [recommends](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens#keeping-your-personal-access-tokens-secure) using the CLI, 
- as it is more secure and convenient. Note that classical personal access tokens are disabled for the Allianz GitHub organization. Additionally, there are alternative authentication options such as the [Git Credential Manager](https://github.com/GitCredentialManager/git-credential-manager/blob/main/README.md)
+ as it is more secure and convenient. Note that classical personal access tokens are disabled for the Allianz GitHub organization. 
+Additionally, there are alternative authentication options such as the [Git Credential Manager](https://github.com/GitCredentialManager/git-credential-manager/blob/main/README.md), but these are not described in this guide.
+
 
 ---
 
