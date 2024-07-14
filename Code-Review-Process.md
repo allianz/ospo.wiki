@@ -1,8 +1,8 @@
 
 
-Git workflows play a crucial role in the code review process. Two notable methodologies are *GitHub Flow* and *GitFlow*. Despite their similar names, they represent distinct concepts. GitHub Flow is characterized by a modern and simplified approach, contrasting with Gitflow's comprehensive branching model.
+Git workflows play a crucial role in the code review process. A key aspect of maintaining code quality and security is the protection of the main branch. This protection ensures that changes can only be merged into the main branch after a thorough review process, thus preventing unauthorized or potentially harmful code from being incorporated. GitHub Branch Protection is enabled by default for all repositories within the Allianz GitHub organization. If necessary, this default behavior can be deactivated by sending a request to ospo@allianz.de.
 
-Working with [Github Flow](https://docs.github.com/en/get-started/quickstart/github-flow):
+The following outlines a typical workflow for managing code reviews:
 
 1. Create an issue, if not existing yet, to discuss what you want to implement
 2. Fork the repository and create your branch from main
@@ -17,3 +17,5 @@ Working with [Github Flow](https://docs.github.com/en/get-started/quickstart/git
 4. Make sure automated tests do not have errors
     * With errors a PR might be ignored and not receive reviews.
     * If you need a review despite test errors, then mark your PR as draft.
+
+For more details and recommendations, please see the [official documentation](https://docs.github.com/en/get-started/quickstart/github-flow).
