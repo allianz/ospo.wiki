@@ -1,6 +1,6 @@
 
 
-Git workflows play a crucial role in the code review process. A key aspect of maintaining code quality and security is the protection of the main branch. This protection ensures that changes can only be merged into the main branch after a thorough review process, thus preventing unauthorized or potentially harmful code from being incorporated. GitHub Branch Protection is enabled by default for all repositories within the Allianz GitHub organization. If necessary, this default behavior can be customized for specific repositories by sending a request to ospo@allianz.de.
+A key aspect of maintaining code quality and security is the protection of the main branch. This ensures that changes can only be merged into the main branch after a review process, thus preventing unauthorized or potentially harmful code from being incorporated. GitHub Branch Protection is enabled by default for all repositories within the Allianz GitHub organization. If necessary, this default behavior can be customized for specific repositories by sending a request to ospo@allianz.de.
 
 The following outlines a typical workflow for managing code reviews:
 
