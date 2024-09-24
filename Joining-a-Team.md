@@ -14,6 +14,6 @@ After this initial step, you will receive a Github invitation after a few days. 
 
 ## 2. Join the Team
 
-1. Check the config file [repos.yaml](../config/repos.yaml) to find the team name of the desired project.
+1. Check the config file [repos.yaml](https://github.com/allianz/ospo/blob/main/config/repos.yaml) to find the team name of the desired project.
 2. Open GIAM and search for the team name.
 3. Order the item.
