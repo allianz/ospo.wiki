@@ -11,9 +11,7 @@ Additionally, there are alternative authentication options such as the [Git Cred
 ## Method 1: Using GitHub CLI (Recommended)
 
 ### Prerequisites:
-- Git installed on your system.
 - GitHub CLI (`gh`) installed on your system. [Download](https://cli.github.com/).
-- GitHub account for authentication.
 
 ### Instructions:
 
@@ -39,9 +37,6 @@ Additionally, there are alternative authentication options such as the [Git Cred
 
 ## Method 2: Manual Setup with Fine-Grained Token
 
-### Prerequisites:
-- Git installed on your system.
-- GitHub account to create tokens.
 
 ### Instructions:
 
