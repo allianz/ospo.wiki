@@ -62,10 +62,3 @@ To use CC0-1.0:
 Have questions about whether what you're working on matches one of the above example classes and meets the two criteria above, or feel that CC0-1.0 isn't the right license for those cases? Let's talk: <LEGAL_CONTACT>.
 
 Note that there are several other unconditional license options, including the Unlicense, Free Public License 1.0.0/0BSD, WTFPL, and ad hoc public domain dedications. CC0-1.0 is the preferred unconditional license for GitHub projects (see trademark and patents above), it isn't necessarily the right choice for substantial open source projects that want to use an unconditional license (in particular because of its explicit exclusion of any patent grant). That's why choosealicense.com's [unconditional/public domain category](https://choosealicense.com/licenses/) still defaults to Unlicense, and may in the future default to the Open Source Initiative [approved](https://opensource.org/licenses/FPL-1.0.0) Free Public License 1.0.0. Detailed discussion of unconditional licenses in XXX.
-
-## Non-<COMPANY_NAME> projects
-
-While not the focus of this document, worth a mention:
-
-- If you're contributing to an open source project that <COMPANY_NAME> uses but is not the primary maintainer of, you will be contributing under the terms of whatever license the project uses.
-- Make sure the project is under terms that <COMPANY_NAME> can use. If the project license isn't a well-known permissive license (MIT, BSD, Apache 2.0), talk to your manager and <LEGAL_CONTACT> first. If contributing to the project requires accepting a CLA, create an issue in XXX repo. We may [already have a signed corporate CLA](XXX) for the project in question; administrative details for each of these varies, so please ask if you're at all uncertain whether your potential contributions are covered.
