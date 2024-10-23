@@ -60,4 +60,4 @@ To use CC0-1.0:
 - Note there are zero copyright license requirements when using material released under CC0-1.0, but it is usually best practice to maintain license notices and attribution anyway, as you would for MIT and CC-BY software and non-software above.
 
 ***
-This license policy is based on the [Github license compliance template](https://raw.githubusercontent.com/github/github-ospo/refs/heads/main/policies/licensing.md). The original text is licensed under CC-BY.
+This license policy is based on the [Github license compliance template](https://github.com/github/github-ospo/blob/main/policies/licensing.md). The original text is licensed under CC-BY.
