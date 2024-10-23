@@ -14,7 +14,7 @@ If you want to place a notice, the notice must have the following form:
 
 4. All of these must be together on a single line.
 
-### Variations
+## Variations
 No variations are acceptable.
 
 For example DO NOT use the symbol ©, or the abbreviation Copr. in place of the word Copyright.
@@ -34,11 +34,11 @@ When making changes to code with an existing copyright notice:
   so for example,
 
 
-  `Copyright 2020-2022 Allianz and contributors`
+  `Copyright 2020 Allianz and contributors`
 
    becomes
 
-   `Copyright 2010-2024 Allianz and contributors`
+   `Copyright 2020-2024 Allianz and contributors`
 
 NOTE: When a file is re-published with modifications, the copyright notice for that file can (though does not need to be) updated to include the range of years of publication of different versions of that file.
 
