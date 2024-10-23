@@ -13,3 +13,7 @@ If you want to place a notice, the notice must have the following form:
 3. the author (Allianz)
 
 4. All of these must be together on a single line.
+
+
+***
+This copyright policy is based on the [Google Copyright Notice Usage](https://opensource.google/documentation/reference/copyright). The original text is licensed under CC-BY.
