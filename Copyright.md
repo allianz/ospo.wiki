@@ -6,9 +6,9 @@ IMPORTANT: Do not ever remove copyright headers from non-Allianz (third-party) a
 
 If you want to place a notice, the notice must have the following form:
 
-1. the word Copyright
+1. the word `Copyright`
 
-2. the year the file was created in full numeric form (e.g., 2010); don't change this if you edit, move, or copy the file.
+2. the year the file was created in full numeric form (e.g., `2010`); don't change this if you edit, move, or copy the file.
 
 3. the author (Allianz)
 
