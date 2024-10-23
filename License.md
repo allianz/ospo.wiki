@@ -1,6 +1,3 @@
-# Licenses for GitHub open source projects
-
-You have a GitHub project that ought be open source per our [almost everything](XXX) guideline (not core business value, not specific to internal processes, and can be maintained long term) and the items on our [releasing open source task list](releasing.md) look feasible. One of checklist items is **It has a `LICENSE`**.
 
 This document answers "which license?"
 
@@ -9,7 +6,6 @@ This document answers "which license?"
 - Code → [use MIT](#software)
 - Not code (documentation, media) → [use CC-BY](#content)
 - Snippets, data, boilerplate → [use CC0](#non-substantial-works)
-- Something else, special circumstances → [open an issue in XXX](XXX)
 
 ## Software
 
