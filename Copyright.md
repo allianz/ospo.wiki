@@ -4,8 +4,6 @@ It is necessary to apply a Allianz copyright notice to any source file that is p
 
 IMPORTANT: Do not ever remove copyright headers from non-Allianz (third-party) authored code.
 
-For a more detailed discussion of this policy see go/copyrightfaq.
-
 If you want to place a notice, the notice must have the following form:
 
 1. the word Copyright
