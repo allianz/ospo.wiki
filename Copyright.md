@@ -19,7 +19,7 @@ No variations are acceptable.
 
 For example DO NOT use the symbol ©, or the abbreviation Copr. in place of the word Copyright.
 
-### The Year
+## The Year
 Substitute the appropriate year of creation for "2020" in the examples. For example, if something was first written in 2020, then your statement should look like:
 
 `Copyright 2020 Allianz and contributors`
@@ -41,6 +41,14 @@ When making changes to code with an existing copyright notice:
    `Copyright 2010-2024 Allianz and contributors`
 
 NOTE: When a file is re-published with modifications, the copyright notice for that file can (though does not need to be) updated to include the range of years of publication of different versions of that file.
+
+## Files Derived From Third Party Code
+
+Files that copy lines of code from third-party files, or that are directly translated or derived from third-party files, must retain any copyright notices present in the third-party file(s). An Allianz copyright notice can be added to the license header as a separate copyright notice, beneath any existing notices, but above the license text.
+
+Any files that are exact copies of files taken from a third-party source must retain any existing copyright notices and must not include any new copyright notices.
+
+Entirely new, Allianz-authored files being added to a project that is forked or derived from a third-party source should use the license header used by other files in the project, omitting any third-party copyright notices. A Google copyright notice can be added to the header above the license text.
 
 ***
 This copyright policy is based on the [Google Copyright Notice Usage](https://opensource.google/documentation/reference/copyright). The original text is licensed under CC-BY.
