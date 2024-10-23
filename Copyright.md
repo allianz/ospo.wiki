@@ -8,7 +8,7 @@ If you want to place a notice, the notice must have the following form:
 
 1. the word `Copyright`
 
-2. the year the file was created in full numeric form (e.g., `2010`); don't change this if you edit, move, or copy the file.
+2. the year the file was created in full numeric form (e.g., `2020`); don't change this if you edit, move, or copy the file.
 
 3. the author (`Allianz and contributors`)
 
@@ -52,7 +52,21 @@ Entirely new, Allianz-authored files being added to a project that is forked or 
 
 ## Legalisms
 
-For internal or external code, no copyright notice is legally necessary. The situation is different for code that includes someone else's copyright notice. While copyrights are optional, other text such as license headers are not, and the guidelines listed above do not deal with them.
+For internal or external code, no copyright notice is legally necessary. The situation is different for code that includes someone else's copyright notice. While copyrights are optional, other text such as license headers are not.
+
+## License Headers
+
+
+### MIT
+
+```
+Copyright 2024 Allianz and contributors
+
+Use of this source code is governed by an MIT-style
+license that can be found in the LICENSE file or at
+https://opensource.org/licenses/MIT.
+```
+
 
 ***
 This copyright policy is based on the [Google Copyright Notice Usage](https://opensource.google/documentation/reference/copyright). The original text is licensed under CC-BY.
