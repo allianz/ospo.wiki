@@ -19,6 +19,28 @@ No variations are acceptable.
 
 For example DO NOT use the symbol ©, or the abbreviation Copr. in place of the word Copyright.
 
+### The Year
+Substitute the appropriate year of creation for "2020" in the examples. For example, if something was first written in 2020, then your statement should look like:
+
+`Copyright 2020 Allianz and contributors`
+
+There is no need to update the year if the file is just being moved from one place to another.
+
+When making changes to code with an existing copyright notice:
+
+* Retain earliest copyright year.
+* Optionally, add current copyright year.
+  
+  so for example,
+
+
+  `Copyright 2020-2022 Allianz and contributors`
+
+   becomes
+
+   `Copyright 2010-2024 Allianz and contributors`
+
+NOTE: When a file is re-published with modifications, the copyright notice for that file can (though does not need to be) updated to include the range of years of publication of different versions of that file.
 
 ***
 This copyright policy is based on the [Google Copyright Notice Usage](https://opensource.google/documentation/reference/copyright). The original text is licensed under CC-BY.
