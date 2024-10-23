@@ -59,3 +59,5 @@ To use CC0-1.0:
 - If the released material is rendered or published, e.g., as or in web pages, it can also be useful to include a CC0-1.0 notice there, e.g., "Code samples in this documentation are released under CC0-1.0", with a link to <https://creativecommons.org/publicdomain/zero/1.0/> or the repository README.md#Licenses depending on the complexity of the situation. Please ask XXX for help getting it right.
 - Note there are zero copyright license requirements when using material released under CC0-1.0, but it is usually best practice to maintain license notices and attribution anyway, as you would for MIT and CC-BY software and non-software above.
 
+***
+This license policy is based on the [Licenses for GitHub open source projects](https://raw.githubusercontent.com/github/github-ospo/refs/heads/main/policies/licensing.md). The original text is licensed under CC-BY.
