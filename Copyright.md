@@ -50,5 +50,9 @@ Any files that are exact copies of files taken from a third-party source must re
 
 Entirely new, Allianz-authored files being added to a project that is forked or derived from a third-party source should use the license header used by other files in the project, omitting any third-party copyright notices. A Google copyright notice can be added to the header above the license text.
 
+## Legalisms
+
+For internal or external code, no copyright notice is legally necessary. The situation is different for code that includes someone else's copyright notice. While copyrights are optional, other text such as license headers are not, and the guidelines listed above do not deal with them.
+
 ***
 This copyright policy is based on the [Google Copyright Notice Usage](https://opensource.google/documentation/reference/copyright). The original text is licensed under CC-BY.
