@@ -10,7 +10,7 @@ If you want to place a notice, the notice must have the following form:
 
 2. the year the file was created in full numeric form (e.g., `2010`); don't change this if you edit, move, or copy the file.
 
-3. the author (Allianz)
+3. the author (`Allianz`)
 
 4. All of these must be together on a single line.
 
