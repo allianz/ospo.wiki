@@ -14,6 +14,11 @@ If you want to place a notice, the notice must have the following form:
 
 4. All of these must be together on a single line.
 
+### Variations
+No variations are acceptable.
+
+For example DO NOT use the symbol ©, or the abbreviation Copr. in place of the word Copyright.
+
 
 ***
 This copyright policy is based on the [Google Copyright Notice Usage](https://opensource.google/documentation/reference/copyright). The original text is licensed under CC-BY.
