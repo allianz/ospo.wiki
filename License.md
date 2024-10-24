@@ -5,7 +5,7 @@ This document describes the standards for selecting the appropriate license for 
 
 Default: MIT
 
-For most substantial GitHub open source software projects, there's a simple default answer: [MIT](https://choosealicense.com/licenses/mit/). MIT is the [most popular license](https://github.com/blog/1964-open-source-license-usage-on-github-com) for public open source projects on github.com. It has great cultural acceptance and is simple to understand, use, and comply with:
+For substantial open source software projects, the default license is [MIT](https://choosealicense.com/licenses/mit/). MIT is the [most popular license](https://github.com/blog/1964-open-source-license-usage-on-github-com) for public open source projects on github.com. It has great cultural acceptance and is simple to understand, use, and comply with:
 
 - Add a LICENSE.md file with the MIT license text and <COMPANY_NAME> copyright notice: "Copyright (c) <COMPANY_NAME>". You can do this via the web interface (a license picker will automatically appear when you add a new file called LICENSE.md) or by copying the license text from <https://choosealicense.com/licenses/mit>
 - Keep that LICENSE.md file and copyright notice in any modified versions.
