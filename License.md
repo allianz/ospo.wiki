@@ -15,7 +15,7 @@ The default license for Allianz open source software projects is [MIT](https://c
 
 Default: CC-BY-4.0
 
-Occasionally we publish substantial non-software content (e.g., documentation, media) that we want to give others permission to copy, modify, and distribute if they give us credit and don't use our trademarks. That's what CC-BY-4.0 allows. It's roughly equivalent to MIT in terms of being permissive and having good cultural acceptance, but is designed for non-software works (e.g., license notice can be provided with a link rather than including a copy of the license text).
+The default license for Allianz open source non-software content (e.g., documentation, media) is [CC-BY-4.0](). It's roughly equivalent to MIT in terms of being permissive and having good cultural acceptance, but is designed for non-software works (e.g., license notice can be provided with a link rather than including a copy of the license text).
 
 To use CC-BY-4.0:
 
