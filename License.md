@@ -1,11 +1,5 @@
 
-This document answers "which license?"
-
-**TL;DR:**
-
-- Code → [use MIT](#software)
-- Not code (documentation, media) → [use CC-BY](#content)
-- Snippets, data, boilerplate → [use CC0](#non-substantial-works)
+This document describes the standards for selecting the appropriate license for open source projects authored by Allianz. It provides clear guidance for determining which license to apply depending on the nature of the material.
 
 ## Software
 
