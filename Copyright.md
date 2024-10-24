@@ -1,4 +1,4 @@
-This document describes Allianz standards for inclusion of copyright notice and author information in Allianz authored source code. Examples include C++ files, Java files, BUILD files, README files, shell scripts, and others. These standards may be applicable to other forms of written material such as word processor documents and HTML files, but they are not specifically intended to describe proper use in those cases.
+This document describes Allianz standards for inclusion of copyright notice and author information in Allianz authored source code. Examples include C++ files, Java files, BUILD files, README files, shell scripts, and others. 
 
 It is necessary to apply a Allianz copyright notice to any source file that is published or shared outside of Allianz as a component of the file's [license header](https://opensource.google/documentation/reference/releasing/preparing#include-license-file-and-source-code-headers).
 
@@ -20,9 +20,6 @@ No variations are acceptable.
 For example DO NOT use the symbol ©, or the abbreviation Copr. in place of the word Copyright.
 
 ## The Year
-Substitute the appropriate year of creation for "2020" in the examples. For example, if something was first written in 2020, then your statement should look like:
-
-`Copyright 2020 Allianz and contributors`
 
 There is no need to update the year if the file is just being moved from one place to another.
 
