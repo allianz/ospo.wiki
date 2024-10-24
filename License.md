@@ -7,7 +7,7 @@ Default: MIT
 
 The default license for Allianz open source software projects is [MIT](https://choosealicense.com/licenses/mit/). This license is widely accepted within the [open source community](https://github.com/blog/1964-open-source-license-usage-on-github-com) and also the default license for many enterprises such as [Microsoft](https://opensource.microsoft.com/program/#program-releasing). Its simplicity and ease of compliance make it the preferred choice.
 
-- Add a LICENSE.md file with the MIT license text and the [Allianz copyright notice](). You can do this via the [Github license picker]() or by copying the license text from <https://choosealicense.com/licenses/mit>
+- Add a LICENSE.md file with the MIT license text and the [Allianz copyright notice](Copyright). You can do this via the [Github license picker]() or by copying the license text from <https://choosealicense.com/licenses/mit>
 - Keep that LICENSE.md file and copyright notice in any modified versions.
 
 
