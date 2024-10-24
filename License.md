@@ -31,7 +31,7 @@ The default license for Allianz open source non-substantial works is [CC0-1.0](h
 
 - In the case an entire repository should be released under CC0-1.0: Add a LICENSE.md file with the CC0-1.0 license text. You can do this via the [Github license picker](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/adding-a-license-to-a-repository) or by copying the license text from <https://choosealicense.com/licenses/cc0-1.0>
 - In the case particular files or parts of content (e.g., code snippets in documentation) should be released under CC0-1.0, note this precisely in the repository's README.md.
-- If the released material is rendered or published, e.g., as or in web pages, it can also be useful to include a CC0-1.0 notice there, e.g., "Code samples in this documentation are released under CC0-1.0", with a link to <https://creativecommons.org/publicdomain/zero/1.0/> or the repository README.md#Licenses depending on the complexity of the situation. Please ask XXX for help getting it right.
+- If the released material is rendered or published, e.g., as or in web pages, it can also be useful to include a CC0-1.0 notice there, e.g., "Code samples in this documentation are released under CC0-1.0", with a link to <https://creativecommons.org/publicdomain/zero/1.0/>.
 
 ***
 This license policy is based on the [Github license compliance template](https://github.com/github/github-ospo/blob/main/policies/licensing.md). The original text is licensed under [CC-BY](https://github.com/github/github-ospo/tree/main?tab=readme-ov-file#license).
