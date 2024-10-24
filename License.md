@@ -17,8 +17,6 @@ Default: CC-BY-4.0
 
 The default license for Allianz open source non-software content (e.g., documentation, media) is [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/). It's roughly equivalent to MIT in terms of being permissive and having good cultural acceptance, but is designed for non-software works (e.g., license notice can be provided with a link rather than including a copy of the license text).
 
-To use CC-BY-4.0:
-
 - In the case an entire repository should be released under CC-BY-4.0: Add a LICENSE.md file with the CC-BY-4.0 license text. It is unlikely you will want to do this, and it is not facilitated by the web interface license picker. The license text is available at <https://creativecommons.org/licenses/by/4.0/legalcode.txt> but check with XXX to ensure this is what you really want.
 - In the case particular files or parts of content (e.g., documentation or a media file) should be released under CC-BY-4.0, note this precisely in the repository's README.md ([example](https://github.com/allianz/ospo/blob/main/README.md#license-and-acknowledgements)).
 - If the released material is rendered or published, e.g., as or in web pages, it can also be useful to include a CC-BY-4.0 notice there, e.g., "This documentation is released under CC-BY-4.0", with a link to <https://creativecommons.org/licenses/by/4.0/>.
