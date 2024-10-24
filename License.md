@@ -26,22 +26,8 @@ The default license for Allianz open source non-software content (e.g., document
 
 Default: CC0-1.0
 
-MIT and CC-BY-4.0 conditions are easy to comply with, but sometimes projects are better served by not having any conditions, not even a requirement for attribution.
+The default license for Allianz open source non-substantial works is [CC0-1.0](https://choosealicense.com/licenses/cc0-1.0/). The CC0-1.0 license waives all copyright restrictions but still reserves trademark and patent rights. This makes it an appropriate choice for certain types of content, such as sample code snippets, boilerplate material, or configuration templates that offer minimal expressivity and business value. In these cases, the burden of maintaining copyright notices outweighs any potential benefit, making CC0-1.0 the most suitable option.
 
-[CC0-1.0](https://choosealicense.com/licenses/cc0-1.0/) waives all copyright restrictions but reserves trademark and patent rights, making it an easy unconditional license for <COMPANY_NAME> material when:
-
-- burden to user of maintaining copyright notices forever is large relative to incremental value of using licensed material, and
-- there is no demonstrable business value from mandating maintenance of copyright notices
-
-Examples:
-
-1. Sample snippets; eg those under <https://developer.github.com/guides/> discussed in XXX
-2. Starter or other boilerplate material; eg XXX
-3. Purely functional configuration with minimal expressivity that we don't think is/ought be subject to copyright anyway; add certainty that there are no restrictions; eg XXX
-4. Data in which there is clearly no demonstrable business value from mandating maintenance of copyright notices
-5. More substantial code/material alongside/in same repo as one of the above and still no demonstrable business value from restrictions; just use an unconditional license for more substantial bits to minimize number of licenses involved, eg XXX
-
-To use CC0-1.0:
 
 - In the case an entire repository should be released under CC0-1.0: Add a LICENSE.md file with the CC0-1.0 license text. You can do this via the web interface (a license picker will automatically appear when you add a new file called LICENSE.md) or by copying the license text from <https://choosealicense.com/licenses/cc0-1.0>
 - In the case particular files or parts of content (e.g., code snippets in documentation) should be released under CC0-1.0, note this precisely in the repository's README.md ([example](XXX)).
