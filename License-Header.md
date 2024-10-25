@@ -9,4 +9,4 @@ https://opensource.org/licenses/MIT.
 ```
 
 ***
-https://opensource.google/documentation/reference/releasing/licenses
+Based on "[Non-Apache License Text Headers](https://opensource.google/documentation/reference/releasing/licenses)" from open source guidelines by Google LLC, licensed under CC-BY
