@@ -2,29 +2,32 @@ At some point in the life of an open source project, a contributor may ask to be
 
 Rather than attempting to modify the headers for the project to list every single contributor, follow these steps to create additional visibility for contributor acknowledgment. Again, the git history will be the best source of truth as to copyright ownership for each contribution.
 
-Update the copyright statements in your LICENSE file and all file headers to list "The [Project] Authors" rather than "Google":
-Before: Copyright 2014 Google LLC
-After: Copyright 2014 The [Project Name] Authors.
-Create a top-level file named AUTHORS, which will identify the copyright holders of the project. For contributions made under a [Corporate CLA](https://developers.google.com/open-source/cla/corporate), then the copyright belongs to that organization. If it was made under an [Individual CLA](https://developers.google.com/open-source/cla/individual), the submitter has indicated that they own the copyright.
+1. Update the copyright statements in your LICENSE file and all file headers to list "The [Project] Authors" rather than "Google":
 
+   **Before**: Copyright 2014 Google LLC
 
+   **After**: Copyright 2014 The [Project Name] Authors.
 
-```
+2. Create a top-level file named AUTHORS, which will identify the copyright holders of the project. For contributions made under a [Corporate CLA](https://developers.google.com/open-source/cla/corporate), then the copyright belongs to that organization. If it was made under an [Individual CLA](https://developers.google.com/open-source/cla/individual), the submitter has indicated that they own the copyright.
 
-# This is the list of [Project Name]'s significant contributors.
-#
-# This does not necessarily list everyone who has contributed code,
-# especially since many employees of one corporation may be contributing.
-# To see the full list of contributors, see the revision history in
-# source control.
-Google LLC
-Ada Lovelace
-Nikola Tesla
-...
+   ```
 
-```
+   # This is the list of [Project Name]'s significant contributors.
+   #
+   # This does not necessarily list everyone who has contributed code,
+   # especially since many employees of one corporation may be contributing.
+   # To see the full list of contributors, see the revision history in
+   # source control.
+   Google LLC
+   Ada Lovelace
+   Nikola Tesla
+   ...
 
-It is not necessary to proactively list the contributor for every single contribution you receive. Rather, it is sufficient to add contributors when they request to be added. Adding contributors to the AUTHORS file is entirely within the project's discretion and has no implications for copyright ownership.
+   ```
+
+   It is not necessary to proactively list the contributor for every single contribution you receive. Rather, it is sufficient to add 
+   contributors when they request to be added. Adding contributors to the AUTHORS file is entirely within the project's discretion and has no 
+   implications for copyright ownership.
 
 ***
 This policy is based on the [Google Authors File](https://opensource.google/documentation/reference/releasing/authors). The original text is licensed under CC-BY.
