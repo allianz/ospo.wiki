@@ -1,4 +1,4 @@
-Incorporate the following license header to ensure compliance with Allianz’s open-source copyright and licensing policy.
+Incorporate the following license header to ensure compliance with Allianz’s open-source [copyright](Copyright) and [licensing](License) policy.
 Add the text from below to the comments at the top of any Allianz-authored source files.
 
 ## MIT
