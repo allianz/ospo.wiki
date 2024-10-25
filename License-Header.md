@@ -1,3 +1,5 @@
+Add the text from below to the comments at the top of any Allianz-authored source files.
+
 ## MIT
 
 ```
