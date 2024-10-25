@@ -30,4 +30,4 @@ Rather than attempting to modify the headers for the project to list every singl
    implications for copyright ownership.
 
 ***
-Based on the ["Authors File"](https://opensource.google/documentation/reference/releasing/authors) from open source guidelines by Google LLC, licensed under CC-BY
+Based on the "[Authors File](https://opensource.google/documentation/reference/releasing/authors)" from open source guidelines by Google LLC, licensed under CC-BY
