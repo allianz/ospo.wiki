@@ -34,4 +34,4 @@ The default license for Allianz open source non-substantial works is [CC0-1.0](h
 - If the released material is rendered or published, e.g., as or in web pages, it can also be useful to include a CC0-1.0 notice there, e.g., "Code samples in this documentation are released under CC0-1.0", with a link to <https://creativecommons.org/publicdomain/zero/1.0/>.
 
 ***
-This license policy is based on the [Github license template](https://github.com/github/github-ospo/blob/main/policies/licensing.md). The original text is licensed under CC-BY.
+Based on "[Github license template](https://github.com/github/github-ospo/blob/main/policies/licensing.md)" from open source guidelines by Google LLC, licensed under CC-BY
