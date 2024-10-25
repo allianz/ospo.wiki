@@ -83,4 +83,4 @@ limitations under the License.
 ```
 
 ***
-Based on [Copyright Notice Usage](https://opensource.google/documentation/reference/copyright) from open source guidelines by Google LLC, licensed under CC-BY
+Based on "[Copyright Notice Usage](https://opensource.google/documentation/reference/copyright)" from open source guidelines by Google LLC, licensed under CC-BY
