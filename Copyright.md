@@ -83,4 +83,4 @@ limitations under the License.
 ```
 
 ***
-This copyright policy is based on the [Google Copyright Notice Usage](https://opensource.google/documentation/reference/copyright). The original text is licensed under CC-BY.
+Based on [Copyright Notice Usage](https://opensource.google/documentation/reference/copyright) from open source guidelines by Google LLC, licensed under CC-BY
