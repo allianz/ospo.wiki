@@ -2,9 +2,9 @@ At some point in the life of an open source project, a contributor may ask to be
 
 Rather than attempting to modify the headers for the project to list every single contributor, follow these steps to create additional visibility for contributor acknowledgment. Again, the git history will be the best source of truth as to copyright ownership for each contribution.
 
-1. Update the copyright statements in your LICENSE file and all file headers to list "The [Project] Authors" rather than "Google":
+1. Update the copyright statements in your LICENSE file and all file headers to list "The [Project] Authors" rather than "Allianz":
 
-   **Before**: Copyright 2014 Google LLC
+   **Before**: Copyright 2014 Allianz
 
    **After**: Copyright 2014 The [Project Name] Authors.
 
@@ -18,7 +18,7 @@ Rather than attempting to modify the headers for the project to list every singl
    # especially since many employees of one corporation may be contributing.
    # To see the full list of contributors, see the revision history in
    # source control.
-   Google LLC
+   Allianz
    Ada Lovelace
    Nikola Tesla
    ...
