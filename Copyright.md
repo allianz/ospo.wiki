@@ -31,11 +31,11 @@ When making changes to code with an existing copyright notice:
   so for example,
 
 
-  `Copyright 2020 Allianz and contributors`
+  `Copyright 2020 Allianz SE`
 
    becomes
 
-   `Copyright 2020-2024 Allianz and contributors`
+   `Copyright 2020-2024 Allianz SE`
 
 NOTE: When a file is re-published with modifications, the copyright notice for that file can (though does not need to be) updated to include the range of years of publication of different versions of that file.
 
