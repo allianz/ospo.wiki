@@ -1,3 +1,5 @@
+![Page Status](https://img.shields.io/badge/status-under_development-orange)
+
 This document describes Allianz standards for inclusion of copyright notice and author information in Allianz authored source code. Examples include C++ files, Java files, BUILD files, shell scripts, and others. 
 
 It is necessary to apply a Allianz copyright notice to any source file that is published or shared outside of Allianz as a component of the file's [license header](License-Header).
