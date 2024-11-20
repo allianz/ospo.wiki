@@ -1,4 +1,4 @@
-
+![Page Status](https://img.shields.io/badge/status-under_development-orange)
 
 The Developer Certificate of Origin (DCO) is a mechanism used to confirm that contributors have the legal right to submit their work. It is a simple declaration stating that you have the right to submit your contributions, either because the work is yours or you have the appropriate permissions and are willing to contribute under the project's licensing terms.
 
