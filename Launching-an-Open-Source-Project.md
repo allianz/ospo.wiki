@@ -45,18 +45,18 @@ The following steps outline the process for creating and releasing an open-sourc
    - Once all activities have been completed, a final review will be conducted. If no issues are found, you can proceed with creating the repository.
 
 7. **Create GitHub repository**
-   - Create a GIAM group to manage access to the repository. Details can be found [here](creating_a_team.md).
+   - Create a GIAM group to manage access to the repository. Details can be found [here](Creating-a-Team).
    - Update the [repos.yaml](../config/repos.yaml) configuration file to include the new project and submit a pull request for review
    - After the pull request is merged, the repository will be provisioned automatically.
 
 8. **Publish the code**. 
    - After the repository has been provisioned, copy the code into the new repository. Do NOT include the git revision history!
-   - Apply Allianz standard settings and include required files in the GitHub repository, as outlined [here](standards_and_compliance.md).
-   - Verify that [Dependabot](dependabot.md) and [GitHub Code Scanner](code_scanning.md) are functioning properly.
+   - Apply Allianz standard settings and include required files in the GitHub repository, as outlined [here](Standards-and-Compliance).
+   - Verify that [Dependabot](Dependabot) and [GitHub Code Scanner](Code-Scanning) are functioning properly.
 
 9. **Going forward**.
    - Ensure at least one team member is committed to managing community interactions merging pull requests, giving feedback, releasing new versions.
-   - Regularly monitor and update your project to maintain its overall health; otherwise, it will be [automatically archived](archiving_a_repository.md) due to inactivity.
+   - Regularly monitor and update your project to maintain its overall health; otherwise, it will be [automatically archived](Archiving-a-Repository) due to inactivity.
    - Make your life easier as an open source maintainer, [from documenting processes to leveraging your community](https://opensource.guide/best-practices/).
    - [Build a community that encourages people](https://opensource.guide/building-community/) to use, contribute to, and share your project.
 
