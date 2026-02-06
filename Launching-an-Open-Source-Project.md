@@ -31,7 +31,7 @@ The following steps outline the process for creating and releasing an open-sourc
      - Use inclusive language.
 
 6. **Code license**.
-     - Pick on of the prefered licenses - other licenses must be cleared with legal.
+     - Pick on of the [prefered licenses](License) - other licenses must be cleared with legal.
      - Review all license dependencies for compatibility with the chosen license.
      - If your repository vendors third-party OSS which is not managed/vendored by a dependency manager (e.g. `RubyGems`), describe its use and its license in a `NOTICE` file. 
      - Add copyright and license headers  at the top of each file (optional):
