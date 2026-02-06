@@ -62,4 +62,4 @@ The following steps outline the process for creating and releasing an open-sourc
 
 ----
 
-This release process is based on the GitHub [release process template](https://github.com/github/github-ospo/blob/main/policies/releasing.md) with some adoptions from the [Yahoo release process](https://yahoo.github.io/oss-guide/docs/publishing/prepare.html). The original text is licensed under CC-BY.
+This release process is based on the GitHub [release process template](https://github.com/github/github-ospo/blob/main/policies/releasing.md) with some adoptions from the [Yahoo release process](https://github.com/yahoo/oss-guide/blob/master/docs/publishing/prepare.md). The original text is licensed under CC-BY.
