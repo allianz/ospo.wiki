@@ -46,7 +46,7 @@ The following steps outline the process for creating and releasing an open-sourc
 
 7. **Create GitHub repository**
    - Create a GIAM group to manage access to the repository. Details can be found [here](Creating-a-Team).
-   - Update the [repos.yaml](../config/repos.yaml) configuration file to include the new project and submit a pull request for review
+   - Update the [repos.yaml](https://github.com/allianz/ospo/blob/main/config/repos.yaml) configuration file to include the new project and submit a pull request for review
    - After the pull request is merged, the repository will be provisioned automatically.
 
 8. **Publish the code**. 
