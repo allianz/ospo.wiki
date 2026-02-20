@@ -1,6 +1,6 @@
 ![Page Status](https://img.shields.io/badge/status-under_development-orange)
 
-This document describes the standards for selecting the appropriate license for open source projects authored by Allianz. It provides clear guidance for determining which license to apply depending on the nature of the material.
+This document describes the standards for selecting the appropriate license for open source projects authored by Allianz. It provides guidance for determining which license to apply depending on the nature of the material.
 
 ## Software
 
