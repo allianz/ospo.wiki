@@ -6,7 +6,7 @@ This guideline explains how to set copyright notices and when to use an AUTHORS 
 
 Use Allianz as the sole rights holder in the LICENSE and in every file header. An AUTHORS file is not required.
 ```
-Copyright Allianz and its affiliates
+Copyright Allianz SE and its affiliates
 ```
 
 ## Projects with external contributors
