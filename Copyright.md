@@ -4,13 +4,14 @@ This guideline explains how to set copyright notices and when to use an AUTHORS 
 
 ## Projects without external contributors
 
+Use Allianz as the sole rights holder in the LICENSE and in every file header. An AUTHORS file is not required.
 ```
 Copyright Allianz and its affiliates
 ```
 
 ## Projects with external contributors
 
-For projects with external contributions, attribute copyright to “The <Project Name> Authors” in the LICENSE and in every file header, and include a top‑level AUTHORS file. Maintain authorship entries on request or as maintainers see fit, recording companies for corporate submissions and people for individual submissions.
+For projects with external contributions, attribute copyright to “The <Project Name> Authors” in the LICENSE and in every file header, and include a top‑level AUTHORS file. Maintain authorship entries on request or as maintainers see fit, recording companies for corporate submissions and people for individual submissions. Do not mix “Allianz and its affiliates” with “The  Authors.”
 
 ```
 Copyright The <Project Name> Authors
