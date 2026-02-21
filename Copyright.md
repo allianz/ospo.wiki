@@ -1,58 +1,30 @@
 ![Page Status](https://img.shields.io/badge/status-under_development-orange)
 
-This document describes Allianz standards for inclusion of copyright notice and author information in Allianz authored source code. Examples include C++ files, Java files, BUILD files, shell scripts, and others. 
+This guideline explains how to set copyright notices and when to use an AUTHORS file for Allianz open source projects.
 
-It is necessary to apply a Allianz copyright notice to any source file that is published or shared outside of Allianz as a component of the file's [license header](License-Header).
+## Projects without external contributors
 
-IMPORTANT: Do not ever remove copyright headers from non-Allianz (third-party) authored code.
+```
+Copyright Allianz and its affiliates
+```
 
-If you want to place a notice, the notice must have the following form:
+## Projects without external contributors
 
-1. the word `Copyright`
+```
+Copyright The <Project Name> Authors
+```
 
-2. the year the file was created in full numeric form (e.g., `2020`); don't change this if you edit, move, or copy the file.
-
-3. the author (`Allianz SE`)
-
-4. All of these must be together on a single line.
-
-## Variations
-No variations are acceptable.
-
-For example DO NOT use the symbol ©, or the abbreviation Copr. in place of the word Copyright.
-
-## The Year
-
-There is no need to update the year if the file is just being moved from one place to another.
-
-When making changes to code with an existing copyright notice:
-
-* Retain earliest copyright year.
-* Optionally, add current copyright year.
-  
-  so for example,
-
-
-  `Copyright 2020 Allianz SE`
-
-   becomes
-
-   `Copyright 2020-2024 Allianz SE`
-
-NOTE: When a file is re-published with modifications, the copyright notice for that file can (though does not need to be) updated to include the range of years of publication of different versions of that file.
-
-## Files Derived From Third Party Code
-
-Files that copy lines of code from third-party files, or that are directly translated or derived from third-party files, must retain any copyright notices present in the third-party file(s). An Allianz copyright notice can be added to the license header as a separate copyright notice, beneath any existing notices, but above the license text.
-
-Any files that are exact copies of files taken from a third-party source must retain any existing copyright notices and must not include any new copyright notices.
-
-Entirely new, Allianz-authored files being added to a project that is forked or derived from a third-party source should use the license header used by other files in the project, omitting any third-party copyright notices. A Google copyright notice can be added to the header above the license text.
-
-## Legalisms
-
-For internal or external code, no copyright notice is legally necessary. The situation is different for code that includes someone else's copyright notice. While copyrights are optional, other text such as license headers are not.
-
-
+```
+# This is the list of [Project Name]'s significant contributors.
+#
+# This does not necessarily list everyone who has contributed code,
+# especially since many employees of one corporation may be contributing.
+# To see the full list of contributors, see the revision history in
+# source control.
+Allianz Technology
+Ada Lovelace
+Nikola Tesla
+...
+```
 ***
-Based on "[Copyright Notice Usage](https://opensource.google/documentation/reference/copyright)" from open source guidelines by Google LLC, licensed under CC-BY
+Based on "[AUTHORS File](https://opensource.google/documentation/reference/releasing/authors)" from open source guidelines by Google LLC, licensed under CC-BY
