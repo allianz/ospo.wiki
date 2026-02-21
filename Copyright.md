@@ -9,7 +9,7 @@ License and file header
 Copyright Allianz and its affiliates
 ```
 
-## Projects without external contributors
+## Projects with external contributors
 
 For projects with external contributions, attribute copyright to “The <Project Name> Authors” in the LICENSE and in every file header, and include a top‑level AUTHORS file. Maintain authorship entries on request or as maintainers see fit, recording companies for corporate submissions and people for individual submissions.
 
