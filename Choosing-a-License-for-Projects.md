@@ -11,7 +11,7 @@ The default license for Allianz open source software projects is [MIT](https://c
 - Add a LICENSE.md file with the MIT license text and the [Allianz copyright notice](Copyright). You can do this via the [Github license picker](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/adding-a-license-to-a-repository) or by copying the license text from <https://choosealicense.com/licenses/mit>
 - Keep that LICENSE.md file and copyright notice in any modified versions.
 
-**Alternative: Apache License 2.0**
+Alternative: Apache License 2.0
 
 Apache‑2.0 is a widely adopted license across the industry (e.g., [Google](https://opensource.google/documentation/reference/releasing/preparing#license)). It’s a good fit for larger or strategic projects.
 
