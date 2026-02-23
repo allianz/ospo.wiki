@@ -3,8 +3,10 @@
 
 The following steps outline the process for creating and releasing an open-source project. Please note that this process is not finalized, yet.
 
-1. **Get approval**. 
-   - Seek approval from the relevant business line and forward the approval via email to ospo@allianz.com.
+1. **Contact us**. 
+   - If your team is interested in launching an open‑source project, contact us at ospo@allianz.com.
+   - Briefly describe what you plan to release and why.
+   - If business approval is already available, attach it.
 
 2. **Register your release**. 
    - Fill out the [registration form](https://forms.office.com/e/6CWzqV1FYe) (internal) to express your intention to release non-product code (such as utility libraries, tools, and sample code).
