@@ -9,7 +9,7 @@ The following steps outline the process for creating and releasing an open-sourc
    - If business approval is already available, attach it.
 
 2. **Provide project metadata.** 
-   - Submit the project metadata using the form; the link will be provided after the first contact. ([form](https://forms.office.com/e/6CWzqV1FYe))
+   - Submit the project metadata using a form; the link will be provided after the first contact. ([form](https://forms.office.com/e/6CWzqV1FYe))
      
 3. **Name your project**.
    - Check that it does not conflict with an existing project or infringe on any [trademarks](https://www.trademarkia.com/).
